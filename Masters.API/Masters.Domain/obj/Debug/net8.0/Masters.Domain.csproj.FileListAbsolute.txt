@@ -1,0 +1,14 @@
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\bin\Debug\net8.0\Masters.Domain.deps.json
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\bin\Debug\net8.0\Masters.Domain.runtimeconfig.json
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\bin\Debug\net8.0\Masters.Domain.dll
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\bin\Debug\net8.0\Masters.Domain.pdb
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.csproj.AssemblyReference.cache
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.AssemblyInfoInputs.cache
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.AssemblyInfo.cs
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.csproj.CoreCompileInputs.cache
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.dll
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\obj\Debug\net8.0\refint\Masters.Domain.dll
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.pdb
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\obj\Debug\net8.0\Masters.Domain.genruntimeconfig.cache
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Domain\obj\Debug\net8.0\ref\Masters.Domain.dll

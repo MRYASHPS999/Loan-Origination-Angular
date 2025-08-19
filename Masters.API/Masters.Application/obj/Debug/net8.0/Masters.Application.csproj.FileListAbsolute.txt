@@ -1,0 +1,15 @@
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\bin\Debug\net8.0\Masters.Application.deps.json
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\bin\Debug\net8.0\Masters.Application.dll
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\bin\Debug\net8.0\Masters.Application.pdb
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\obj\Debug\net8.0\Masters.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\obj\Debug\net8.0\Masters.Application.AssemblyInfoInputs.cache
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\obj\Debug\net8.0\Masters.Application.AssemblyInfo.cs
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\obj\Debug\net8.0\Masters.Application.csproj.CoreCompileInputs.cache
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\obj\Debug\net8.0\Masters.Application.dll
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\obj\Debug\net8.0\refint\Masters.Application.dll
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\obj\Debug\net8.0\Masters.Application.pdb
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\obj\Debug\net8.0\ref\Masters.Application.dll
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\bin\Debug\net8.0\Masters.Domain.dll
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\bin\Debug\net8.0\Masters.Domain.pdb
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\obj\Debug\net8.0\Masters.Application.csproj.AssemblyReference.cache
+C:\Users\yashp\3D Objects\C Sharp Projects\JWT Auth With Angular\JWT Auth API\Masters.API\Masters.Application\obj\Debug\net8.0\Masters..9112F25C.Up2Date
